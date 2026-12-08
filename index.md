@@ -23,11 +23,11 @@ I am an Assistant Professor at Mahindra University.
 - Workshop in Machine Learning
 - Computational Biology
 
-### Course Websites for Fall 2026
+### Courses for Fall 2026
 - Python Biopython for Biotechnologists
 - Bioinformatics and Computational Biology
 
-### Course Websites for Spring 2026
+### Courses for Spring 2026
 - Evolutionary Genomics of Pathogens
 - Computational Genomics/ Workshop in Genomic Data Analysis
 - AI and DataScience for Biotechnologists
