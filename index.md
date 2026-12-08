@@ -18,6 +18,15 @@ I am an Assistant Professor at Mahindra University.
 - [Python and Biopython](https://turingtranscript.github.io/python/) 
 - [Bioinformatics and Computational Biology](https://turingtranscript.github.io/bioinfo/)
 --->
+### Course Websites for Spring 2027
+- Workshop in Python
+- Workshop in Machine Learning
+- Computational Biology
+
+### Course Websites for Fall 2026
+- Python Biopython for Biotechnologists
+- Bioinformatics and Computational Biology
+
 ### Course Websites for Spring 2026
 - Evolutionary Genomics of Pathogens
 - Computational Genomics/ Workshop in Genomic Data Analysis
